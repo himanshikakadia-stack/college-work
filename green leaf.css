@@ -1,0 +1,27 @@
+h1{
+  color: rgb(2, 70, 2);
+  background-color: rgb(40, 201, 147);
+  font-family: Arial, sans-serif;
+}
+body{
+  background-color:rgb(164, 250, 164);
+}
+a{
+   font-family: monospace;
+   font-size: large;
+   color: darkolivegreen;
+   
+}
+h3{
+  font-family: monospace;
+  color: crimson;
+  font-size: large;
+}
+p{
+  font-family: cursive;
+  color: darkolivegreen;
+}
+li{
+  font-family: cursive;
+  color: darkolivegreen;
+}
